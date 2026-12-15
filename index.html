@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hotel Jetty Grand, Rajahmundry | Luxury Hospitality &amp; Stays</title>
+  <meta name="description" content="Experience refined hospitality at Hotel Jetty Grand, Rajahmundry. 44 luxury rooms &amp; suites, multi-cuisine dining, grand banquet halls, and 24/7 concierge at Kumari Talkies Road." />
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <!-- Top Utility Strip -->
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <div class="top-strip-left">
+        <span>7-28-37, Kumari Talkies Road, Tyagaraja Nagar, Rajahmundry 533101</span>
+      </div>
+      <div class="top-strip-right">
+        <a href="tel:+919381106960">Reservations: +91 93811 06960</a>
+        <a href="https://wa.me/919381106960?text=Hello%20Hotel%20Jetty%20Grand%20Rajahmundry%2C%20I%20would%20like%20to%20inquire%20about%20a%20stay." target="_blank" rel="noopener">WhatsApp Concierge</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link">
+        <img src="assets/images/logo.svg" alt="Hotel Jetty Grand Logo" class="brand-logo-img" />
+        <div class="brand-text">
+          <span class="brand-name">JETTY GRAND</span>
+          <span class="brand-sub">Rajahmundry</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main Navigation">
+        <a href="index.html" class="active">Overview</a>
+        <a href="rooms.html">Rooms &amp; Suites</a>
+        <a href="dining.html">Dining</a>
+        <a href="events.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#bookingBarForm" class="btn btn-gold">Book Your Stay</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <img src="assets/images/hero-lobby.jpg" alt="Hotel Jetty Grand Lobby" class="hero-bg" />
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-badge">Rajahmundry's Premier Hospitality Address</div>
+      <h1 class="hero-title">Timeless Elegance in the Heart of <span>Rajahmundry</span></h1>
+      <p class="hero-subtitle">
+        Discover 44 thoughtfully appointed rooms &amp; suites, signature multi-cuisine dining, and bespoke event spaces—crafted for discerning business and leisure travelers along the Godavari.
+      </p>
+      <div class="hero-cta-group">
+        <a href="rooms.html" class="btn btn-gold">Explore Rooms &amp; Suites</a>
+        <a href="tel:+919381106960" class="btn btn-outline-light">Call +91 93811 06960</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating Booking Inquiry Bar -->
+  <div class="container booking-bar-wrap">
+    <form class="booking-bar" id="bookingBarForm">
+      <div class="booking-field">
+        <label for="checkinDate">Check-In</label>
+        <input type="date" id="checkinDate" required />
+      </div>
+      <div class="booking-field">
+        <label for="checkoutDate">Check-Out</label>
+        <input type="date" id="checkoutDate" required />
+      </div>
+      <div class="booking-field">
+        <label for="roomSelect">Accommodation</label>
+        <select id="roomSelect">
+          <option value="Deluxe Room (Double / Twin)">Deluxe Room</option>
+          <option value="Luxury Room">Luxury Room</option>
+          <option value="Semi Suite">Semi Suite</option>
+          <option value="Presidential Suite">Presidential Suite</option>
+        </select>
+      </div>
+      <div class="booking-field">
+        <label for="guestsSelect">Guests</label>
+        <select id="guestsSelect">
+          <option value="1 Adult">1 Adult</option>
+          <option value="2 Adults" selected>2 Adults</option>
+          <option value="2 Adults, 1 Child">2 Adults, 1 Child</option>
+          <option value="3 Adults">3 Adults</option>
+          <option value="Family / Group">Family / Group</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-gold">Check Availability</button>
+    </form>
+  </div>
+
+  <!-- Editorial Welcome & Property Highlights -->
+  <section class="section">
+    <div class="container">
+      <div class="split-grid">
+        <div>
+          <div class="eyebrow">Welcome to Hotel Jetty Grand</div>
+          <h2 class="section-title">Warm Godavari Hospitality Meets <em>Contemporary Luxury</em></h2>
+          <p class="section-lead">
+            Centrally situated on Kumari Talkies Road in Tyagaraja Nagar, Hotel Jetty Grand blends refined comfort with effortless connectivity. Whether arriving for corporate engagements, family celebrations, or a serene cultural retreat near the sacred Godavari riverfront, every stay is curated with signature warmth.
+          </p>
+          <div style="margin-top: 28px; display: flex; gap: 14px; flex-wrap: wrap;">
+            <a href="contact.html" class="btn btn-outline-dark">Location &amp; Directions</a>
+            <button type="button" class="btn btn-gold" data-wa-inquiry="General Room Reservation & Best Direct Rate">Instant WhatsApp Inquiry</button>
+          </div>
+        </div>
+        <div class="split-media">
+          <img src="assets/images/suite-room.jpg" alt="Hotel Jetty Grand Luxury Suite" />
+        </div>
+      </div>
+
+      <div class="metrics-grid">
+        <div class="metric-item">
+          <div class="metric-value">44</div>
+          <div class="metric-label">Rooms &amp; Suites</div>
+          <div class="metric-sub">Across 5 curated floors</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-value">2 km</div>
+          <div class="metric-label">Railway Station</div>
+          <div class="metric-sub">Minutes from Godavari &amp; Main Station</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-value">15 km</div>
+          <div class="metric-label">Rajahmundry Airport</div>
+          <div class="metric-sub">Chauffeur transfers on request</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-value">24/7</div>
+          <div class="metric-label">Concierge &amp; Dining</div>
+          <div class="metric-sub">Round-the-clock guest care</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Signature Accommodations Preview -->
+  <section class="section section-cream">
+    <div class="container">
+      <div class="section-header-split">
+        <div>
+          <div class="eyebrow">Accommodations</div>
+          <h2 class="section-title">Restful Sanctuaries &amp; <em>Suites</em></h2>
+          <p class="section-lead">Thoughtfully designed rooms with plush bedding, warm gold-and-ivory aesthetics, and modern business comforts.</p>
+        </div>
+        <a href="rooms.html" class="btn btn-outline-dark">View All Categories</a>
+      </div>
+
+      <div class="cards-grid-2">
+        <article class="room-card">
+          <div class="room-card-img-wrap">
+            <img src="assets/images/suite-room.jpg" alt="Presidential Suite" />
+            <span class="room-tag">Signature Suite</span>
+          </div>
+          <div class="room-card-body">
+            <h3 class="room-card-title">Presidential Suite</h3>
+            <p class="room-card-desc">Our crown jewel featuring an expansive bedroom, separate lounge seating, curated gold-accented interiors, and priority concierge service.</p>
+            <div class="room-specs">
+              <span class="room-spec-pill">King Bed</span>
+              <span class="room-spec-pill">Separate Lounge</span>
+              <span class="room-spec-pill">High-Speed Wi-Fi</span>
+              <span class="room-spec-pill">24h Room Service</span>
+            </div>
+            <div class="room-card-footer">
+              <a href="rooms.html#presidential" class="btn btn-outline-dark">Room Details</a>
+              <button type="button" class="btn btn-gold" data-book-room="Presidential Suite">Book Now</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="room-card">
+          <div class="room-card-img-wrap">
+            <img src="assets/images/hero-lobby.jpg" alt="Luxury & Semi Suite" />
+            <span class="room-tag">Executive Favorite</span>
+          </div>
+          <div class="room-card-body">
+            <h3 class="room-card-title">Semi Suites &amp; Luxury Rooms</h3>
+            <p class="room-card-desc">Spacious, sunlit sanctuaries tailored for extended stays and business travelers—complete with dedicated work desks and tranquil ambiance.</p>
+            <div class="room-specs">
+              <span class="room-spec-pill">Double / Twin</span>
+              <span class="room-spec-pill">Work Desk</span>
+              <span class="room-spec-pill">Flat-Screen TV</span>
+              <span class="room-spec-pill">24h Hot/Cold Bath</span>
+            </div>
+            <div class="room-card-footer">
+              <a href="rooms.html#semi-suite" class="btn btn-outline-dark">Room Details</a>
+              <button type="button" class="btn btn-gold" data-book-room="Semi Suite">Book Now</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dining Experience -->
+  <section class="section">
+    <div class="container">
+      <div class="split-grid">
+        <div class="split-media">
+          <img src="assets/images/dining-restaurant.jpg" alt="Hotel Jetty Grand Multi-Cuisine Restaurant" />
+        </div>
+        <div>
+          <div class="eyebrow">Culinary Excellence</div>
+          <h2 class="section-title">Flavors of Andhra &amp; <em>Global Gastronomy</em></h2>
+          <p class="section-lead">
+            Indulge in authentic Coastal Andhra delicacies, aromatic North Indian classics, and contemporary global favorites at our signature multi-cuisine restaurant—or enjoy 24-hour private in-room dining.
+          </p>
+          <div style="margin-top: 28px; display: flex; gap: 14px; flex-wrap: wrap;">
+            <a href="dining.html" class="btn btn-gold">Explore Dining</a>
+            <button type="button" class="btn btn-outline-dark" data-wa-inquiry="Table Reservation at Multi-Cuisine Restaurant">Reserve a Table</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Events & Banquets -->
+  <section class="section section-cream">
+    <div class="container">
+      <div class="split-grid">
+        <div>
+          <div class="eyebrow">Celebrations &amp; Conferences</div>
+          <h2 class="section-title">Grand Banquets &amp; <em>Bespoke Gatherings</em></h2>
+          <p class="section-lead">
+            From intimate wedding receptions and milestone family celebrations to executive conferences, our versatile banquet spaces pair timeless gold-and-ivory decor with dedicated culinary and event teams.
+          </p>
+          <div style="margin-top: 28px; display: flex; gap: 14px; flex-wrap: wrap;">
+            <a href="events.html" class="btn btn-gold">View Event Venues</a>
+            <button type="button" class="btn btn-outline-dark" data-wa-inquiry="Banquet Hall & Event Package Quote">Request Event Quote</button>
+          </div>
+        </div>
+        <div class="split-media">
+          <img src="assets/images/banquet-hall.jpg" alt="Hotel Jetty Grand Banquet Hall" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guest Amenities (Dark Luxury Band) -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-header-split">
+        <div>
+          <div class="eyebrow">Thoughtful Comforts</div>
+          <h2 class="section-title">Signature Services &amp; <em>Amenities</em></h2>
+          <p class="section-lead">Every detail is engineered for effortless convenience during your time in Rajahmundry.</p>
+        </div>
+      </div>
+
+      <div class="cards-grid-3">
+        <div class="amenity-card">
+          <div class="amenity-icon">&#9733;</div>
+          <h3 class="amenity-title">24-Hour Front Desk &amp; Concierge</h3>
+          <p class="amenity-desc">Seamless check-in assistance, local sightseeing guidance, and round-the-clock room service.</p>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-icon">&#9992;</div>
+          <h3 class="amenity-title">Airport &amp; Station Transfers</h3>
+          <p class="amenity-desc">Reliable pickup and drop-off to Rajahmundry Airport (~15 km) and Railway Station (~2 km).</p>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-icon">&#9875;</div>
+          <h3 class="amenity-title">Cellar Parking &amp; Valet</h3>
+          <p class="amenity-desc">Dedicated, secure cellar parking for guests and banquet visitors with elevator access to all 5 floors.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div style="display:flex; align-items:center; gap:12px; margin-bottom:16px;">
+            <img src="assets/images/logo.svg" alt="Hotel Jetty Grand" style="height:46px;" />
+            <div>
+              <div style="font-family:var(--font-serif); font-size:1.3rem; font-weight:700; color:var(--white); letter-spacing:0.08em;">HOTEL JETTY GRAND</div>
+              <div style="font-size:0.65rem; letter-spacing:0.25em; color:var(--gold-400); text-transform:uppercase;">Rajahmundry</div>
+            </div>
+          </div>
+          <p style="font-size:0.88rem; color:rgba(255,255,255,0.68); max-width:320px;">
+            44-room landmark hotel in Innespeta, Rajahmundry—offering Presidential Suite to Deluxe stays, multi-cuisine dining, and banquet hospitality.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Pages</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Overview</a></li>
+            <li><a href="rooms.html">Rooms &amp; Suites (44)</a></li>
+            <li><a href="dining.html">Dining</a></li>
+            <li><a href="events.html">Events &amp; Banquets</a></li>
+            <li><a href="gallery.html">Gallery &amp; Location</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Rajahmundry Desk</h4>
+          <div class="footer-contact-list">
+            <div class="footer-contact-item">
+              <span class="footer-contact-icon">&#9906;</span>
+              <span>7-28-37, Kumari Talkies Road, Opposite Kalinga Restaurant, Tyagaraja Nagar, Innespeta, Rajahmundry, Andhra Pradesh 533101</span>
+            </div>
+            <div class="footer-contact-item">
+              <span class="footer-contact-icon">&#9742;</span>
+              <a href="tel:+919381106960">+91 93811 06960</a>
+            </div>
+            <div class="footer-contact-item">
+              <span class="footer-contact-icon">&#9993;</span>
+              <a href="mailto:reservations@jettygrand.com">reservations@jettygrand.com</a>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Guest Dispatches</h4>
+          <p style="font-size:0.88rem; color:rgba(255,255,255,0.72);">
+            Receive seasonal staycation offers and Rajahmundry dining updates.
+          </p>
+          <form class="footer-newsletter-form">
+            <input type="email" placeholder="Your email address" required />
+            <button type="submit">Join</button>
+          </form>
+          <div class="footer-newsletter-msg"></div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Hotel Jetty Grand, Rajahmundry. All rights reserved.</span>
+        <span>Direct Reservations: +91 93811 06960</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
